@@ -1,0 +1,10 @@
+# Copy this file to your own config location and replace the alias.
+# The alias, address, user, key and any proxy belong in your SSH config,
+# not in Artboard Courier.
+host = "design-pc"
+remote_dir = ".artboard-courier"
+
+# DANGER: arbitrary JSX is arbitrary code execution in the Windows desktop
+# session. It is not sandboxed. Leave this false unless you deliberately
+# need the `run` command.
+allow_arbitrary_jsx = false
