@@ -9,10 +9,10 @@ It adds no cloud relay, HTTP server, network listener, polling service, or
 telemetry. Each job is uploaded over SSH, an on-demand interactive Windows
 task runs it through COM, and the result returns over the same SSH call.
 
-> **Pre-release candidate.** The project name **Artboard Courier** and the
-> **MIT License** were selected on 2026-12-18. This is not yet a finished
-> public release: the name has not had a formal trademark clearance, and
-> this candidate has not had a clean-user Windows installation test.
+> **Early public release.** Artboard Courier is available under the MIT License.
+> It has been live-tested in an isolated same-user Windows installation, but it
+> has not yet had a clean-user installation test, and the project name has not
+> had a formal trademark clearance.
 
 Not affiliated with, sponsored by, or endorsed by Adobe.
 
